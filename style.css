@@ -46,3 +46,9 @@ footer a{color:#a9b3ae;margin:0 8px}
 [data-l]{display:none}
 html[lang=de] [data-l=de],html[lang=en] [data-l=en]{display:revert}
 @media(max-width:760px){.feature{grid-template-columns:1fr}.feature:nth-child(even) .txt{order:0}.list{columns:1}body{font-size:18px}}
+
+/* Steam-Logo: Valve-Vorgaben – unverändert, mind. 50 px hoch, frei stehend */
+.steam-logo{display:block;width:max-content;line-height:0;margin:20px auto}
+.steam-logo img{display:block;height:52px;width:auto}
+.steam-logo:focus-visible{outline:2px solid currentColor;outline-offset:6px}
+.tm{font-size:12px;line-height:1.4;max-width:760px;margin:10px auto 0;padding:0 16px}
