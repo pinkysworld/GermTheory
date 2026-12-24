@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css?v=2"><script src="lang.js?v=2"></script>
+<link rel="stylesheet" href="style.css?v=3"><script src="lang.js?v=2"></script>
 <title>Germ Theory: Historical Hospital Management</title>
 <meta name="description" content="Germ Theory ist eine historische Krankenhaus-Simulation. Du baust Säle, stellst Personal ein und musst Ärzte überzeugen, die noch an schlechte Luft glauben.">
 <meta property="og:title" content="Germ Theory: Historical Hospital Management">
 <meta property="og:description" content="The germs are real. No one believes you. A historical hospital management sim.">
-<meta property="og:image" content="img/og.jpg">
+<meta property="og:image" content="https://minh.systems/GermTheory/img/og.jpg">
 </head>
 <body>
 <header class="hero">
 <nav class="wrap">
   <a class="brand" href="./"><img src="favicon.png" alt="">Germ Theory</a>
   <div class="links">
+    <a href="#trailer">Trailer</a>
     <a href="#features"><span data-l="de">Das Spiel</span><span data-l="en">The game</span></a>
     <a href="#bilder"><span data-l="de">Bilder</span><span data-l="en">Screenshots</span></a>
     <button class="lang" onclick="toggleLang()"><span data-l="de">EN</span><span data-l="en">DE</span></button>
@@ -37,9 +38,14 @@
 </header>
 
 <main>
+<section id="trailer" class="kino"><div class="wrap">
+  <h2><span data-l="en">204 patients. 178 beds.</span><span data-l="de">204 Patienten. 178 Betten.</span></h2>
+  <div class="film"><video data-film="media/trailer_{l}_{h}.mp4" data-poster="media/trailer_{l}.webp" data-titel-de="Trailer zu Germ Theory, 43 Sekunden" data-titel-en="Germ Theory trailer, 43 seconds" poster="media/trailer_en.webp" controls playsinline preload="none"><source src="media/trailer_en_720.mp4" type="video/mp4"></video></div>
+  <p><span data-l="en">43 seconds from the game, with sound.</span><span data-l="de">43 Sekunden aus dem Spiel, mit Ton.</span></p>
+</div></section>
 <section id="features"><div class="wrap">
   <div class="feature">
-    <div><img class="shot" src="img/10_build_wards_en.jpg" alt="" loading="lazy" width="1600" height="900"></div>
+    <div class="schleife"><video data-schleife="media/build_{l}.mp4" data-poster="media/build_{l}.webp" poster="media/build_en.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
     <div class="txt">
       <h3><span data-l="de">Ein Krankenhaus bauen, Saal für Saal</span><span data-l="en">Build a hospital, ward by ward</span></h3>
       <p><span data-l="de">Du fängst mit einem alten Korridorspital an und baust es nach und nach zum luftigen Pavillonsystem aus, mit Sälen, Isolierstation, Operationssaal, Waschküche und Apotheke. Du siehst alles im Querschnitt, und mittendrin arbeitet das Personal.</span><span data-l="en">Start with an old corridor hospital and grow towards the airy pavilion system: wards, isolation unit, operating theatre, laundry, pharmacy. All in cutaway, with staff at work in the middle of it.</span></p>
@@ -75,6 +81,15 @@
   </div>
 </div></section>
 
+<section class="alltag"><div class="wrap">
+  <h2><span data-l="en">A hospital is never still</span><span data-l="de">Im Krankenhaus steht nichts still</span></h2>
+  <div class="trio">
+    <div class="schleife"><video data-schleife="media/ward_{l}.mp4" data-poster="media/ward_{l}.webp" poster="media/ward_en.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+    <div class="schleife"><video data-schleife="media/crisis_{l}.mp4" data-poster="media/crisis_{l}.webp" poster="media/crisis_en.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+    <div class="schleife"><video data-schleife="media/timelapse_{l}.mp4" data-poster="media/timelapse_{l}.webp" poster="media/timelapse_en.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  </div>
+</div></section>
+
 <section class="dark"><div class="wrap">
   <h2><span data-l="de">Was dich im Spiel erwartet</span><span data-l="en">What to expect in the game</span></h2>
   <ul class="list">
@@ -105,5 +120,6 @@
   <p>© 2026 Minh Nguyen Studios</p>
   <p class="tm"><span data-l="de">©2026 Valve Corporation. Steam und das Steam-Logo sind Marken und/oder eingetragene Marken der Valve Corporation in den USA und/oder anderen Ländern.</span><span data-l="en">©2026 Valve Corporation. Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries.</span></p>
 </footer>
+<script src="film.js?v=1"></script>
 </body>
 </html>
